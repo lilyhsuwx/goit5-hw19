@@ -1,14 +1,17 @@
-import "ImageGallery.css"
+import "./ImageGallery.css"
 import ImageGalleryItem from "../ImageGalleryItem/ImageGalleryItem"
 
-function ImageGallery(images) {
+function ImageGallery({images}) {
 
     return(
         <>
             <ul className="gallery">
                {images.map((image) => {
                     return (
-                        <ImageGalleryItem/>
+                        <ImageGalleryItem
+                        key={image.id}
+                        image={image}
+                        />
                     )
                })}
             </ul>

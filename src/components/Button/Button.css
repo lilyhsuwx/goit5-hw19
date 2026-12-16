@@ -1,0 +1,35 @@
+.load-more {
+    display: block;
+    margin: 30px auto;
+    padding: 12px 32px;
+
+    border: none;
+    border-radius: 6px;
+
+    background-color: #3f51b5;
+    color: #fff;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: background-color 250ms ease,
+                transform 250ms ease,
+                box-shadow 250ms ease;
+}
+
+.load-more:hover {
+    background-color: #303f9f;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(63, 81, 181, 0.3);
+}
+
+.load-more:active {
+    transform: translateY(0);
+}
+
+.load-more:focus-visible {
+    outline: 3px solid #9fa8da;
+    outline-offset: 3px;
+}

@@ -1,4 +1,4 @@
-import "./Searchbar.css"
+import './Searchbar.css'
 
 function Searchbar() {
 

@@ -1,9 +1,11 @@
-function ImageGalleryItem() {
+import "./ImageGalleryItem.css"
+
+function ImageGalleryItem({image}) {
 
     return(
         <>
             <li className="gallery-item">
-                <img src="" alt="" />
+                <img src={image.webformatURL} alt={image.tags} />
             </li>
         </>
     )
